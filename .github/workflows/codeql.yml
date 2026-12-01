@@ -45,6 +45,6 @@ jobs:
 
       - name: Analyze
         if: steps.scope.outputs.docs_only != 'true'
-        uses: github/codeql-action/analyze@7999b86c43a865dc79d8923397f35af22de63401 # v4
+        uses: github/codeql-action/analyze@394261f58ca899c6084b9e4e4e20d50ca22a19f7 # v4
         with:
           category: /language:javascript-typescript
